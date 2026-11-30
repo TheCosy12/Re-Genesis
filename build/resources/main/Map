@@ -1,0 +1,276 @@
+
+Oto kompletny poradnik „krok po kroku”, który posłuży Ci jako instrukcja obsługi Twojego projektu w Forge 1.12.2.
+1. Mapa projektu — jak się poruszać?
+Projekt dzieli się na dwa światy: logikę (Java) oraz wygląd i dane (Resources).
+Część 1: src/main/java/com/cosy/regenesisid/ (Kod)
+ReGenesis.java — tylko punkt startowy moda (preInit, init, postInit). Nie dodajesz tu itemów ani bloków.
+init/ — „spis treści” Twojego moda (ModItems, ModBlocks, ModBiomes, ModEnchantments, ModRecipes). Kiedy chcesz coś dodać lub usunąć, zaczynasz właśnie tutaj.
+blocks/, items/, enchantments/, tileentity/ — zachowanie konkretnych obiektów (np. co robi blok po kliknięciu, jak działa szybki piec, co robi enchant).
+world/ — biomy, drzewa i generowanie struktur.
+client/ — wszystko, co widzi tylko gracz na ekranie (modele, GUI okienek).
+Część 2: src/main/resources/ (Wygląd, receptury, struktury)
+Text
+src/main/resources/
+├── mcmod.info                             <-- opis moda w menu "Mods"
+├── pack.mcmeta                            <-- opis paczki zasobów
+└── assets/regenesis/                      <-- MUSI być identyczne jak Reference.MODID!
+    ├── blockstates/                       <-- łączy nazwę bloku z modelem (JSON)
+    ├── lang/
+    │   ├── en_us.lang                     <-- nazwy po angielsku
+    │   └── pl_pl.lang                     <-- nazwy po polsku (opcjonalnie)
+    ├── models/
+    │   ├── block/                         <-- kształt i tekstury bloków w świecie (JSON)
+    │   └── item/                          <-- wygląd itemów i bloków w ekwipunku (JSON)
+    ├── recipes/                           <-- receptury w craftingu (JSON)
+    ├── structures/                        <-- struktury zapisane w grze (.nbt)
+    └── textures/
+        ├── blocks/                        <-- tekstury bloków (.png)
+        ├── items/                         <-- tekstury itemów (.png)
+        └── gui/                           <-- własne tła okienek (.png)
+2. Jak wgrywać tekstury?
+Minecraft 1.12.2 jest bardzo wybredny co do plików graficznych. Trzymaj się tych 4 zasad:
+Format: wyłącznie .png (z przezroczystością dla itemów, liści i sadzonek).
+Wymiary: kwadrat będący wielokrotnością 16 (standardowo 16x16, ewentualnie 32x32, 64x64). Jeśli obrazek ma np. 17x16 albo 100x100, w grze pojawi się różowo-czarna szachownica.
+Nazwy plików: TYLKO małe litery, cyfry i podkreślnik _. Zero spacji, polskich znaków i wielkich liter!
+Dobrze: log_pine.png, pine_cone.png
+Źle: LogPine.png, szyszka 1.png, liście.png
+Gdzie wrzucać:
+Tekstury bloków → assets/regenesis/textures/blocks/
+Tekstury itemów (i sadzonek w ekwipunku) → assets/regenesis/textures/items/
+Wskazówka: w IntelliJ możesz po prostu przeciągnąć plik .png z pulpitu prosto na wybrany folder w drzewku projektu.
+3. Jak robić pliki .json (Gotowe szablony)
+Jak działa łańcuch powiązań w Minecraft 1.12.2?
+Dla Itema: RegistryName → models/item/<nazwa>.json → textures/items/<tekstura>.png
+Dla Bloku: RegistryName → blockstates/<nazwa>.json → models/block/<model>.json → textures/blocks/<tekstura>.png (plus models/item/<nazwa>.json, żeby blok było widać w ręce i ekwipunku!).
+Ważne: Nazwa pliku .json musi być dokładnie taka sama, jak setRegistryName("...") w kodzie Javy!
+A. Zwykły Item (np. pine_cone)
+assets/regenesis/models/item/pine_cone.json:
+JSON
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "regenesis:items/pine_cone"
+    }
+}
+(Jeśli robisz miecz, kilof lub siekierę, zmień "item/generated" na "item/handheld" — wtedy postać będzie trzymać go jak narzędzie, a nie jak zwykły przedmiot).
+B. Zwykły Blok — wszystkie 6 ścian takie same (np. planks_pine)
+Potrzebujesz 3 plików JSON:
+assets/regenesis/blockstates/planks_pine.json:
+JSON
+{
+    "variants": {
+        "normal": { "model": "regenesis:planks_pine" }
+    }
+}
+assets/regenesis/models/block/planks_pine.json:
+JSON
+{
+    "parent": "block/cube_all",
+    "textures": {
+        "all": "regenesis:blocks/planks_pine"
+    }
+}
+assets/regenesis/models/item/planks_pine.json:
+JSON
+{
+    "parent": "regenesis:block/planks_pine"
+}
+C. Pień drzewa (log_pine) — tekstury masz już gotowe!
+Pień ma różne stany obrotu (axis=y/x/z/none) i osobne tekstury na boki oraz górę/dół:
+assets/regenesis/blockstates/log_pine.json:
+JSON
+{
+    "variants": {
+        "axis=y":    { "model": "regenesis:log_pine" },
+        "axis=z":    { "model": "regenesis:log_pine", "x": 90 },
+        "axis=x":    { "model": "regenesis:log_pine", "x": 90, "y": 90 },
+        "axis=none": { "model": "regenesis:log_pine" }
+    }
+}
+assets/regenesis/models/block/log_pine.json:
+JSON
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "regenesis:blocks/log_pine_top",
+        "side": "regenesis:blocks/log_pine"
+    }
+}
+assets/regenesis/models/item/log_pine.json:
+JSON
+{
+    "parent": "regenesis:block/log_pine"
+}
+D. Liście (leaves_pine)
+assets/regenesis/blockstates/leaves_pine.json:
+JSON
+{
+    "variants": {
+        "normal": { "model": "regenesis:leaves_pine" }
+    }
+}
+assets/regenesis/models/block/leaves_pine.json:
+JSON
+{
+    "parent": "block/leaves",
+    "textures": {
+        "all": "regenesis:blocks/leaves_pine"
+    }
+}
+assets/regenesis/models/item/leaves_pine.json:
+JSON
+{
+    "parent": "regenesis:block/leaves_pine"
+}
+E. Sadzonka (sapling_pine)
+W świecie sadzonka jest krzyżykiem (block/cross), a w ekwipunku płaską ikonką! Pamiętaj też, że w kodzie ma stan STAGE (0 i 1), więc oba muszą być w blockstates:
+assets/regenesis/blockstates/sapling_pine.json:
+JSON
+{
+    "variants": {
+        "stage=0": { "model": "regenesis:sapling_pine" },
+        "stage=1": { "model": "regenesis:sapling_pine" }
+    }
+}
+assets/regenesis/models/block/sapling_pine.json:
+JSON
+{
+    "parent": "block/cross",
+    "textures": {
+        "cross": "regenesis:blocks/sapling_pine"
+    }
+}
+assets/regenesis/models/item/sapling_pine.json (zwróć uwagę na item/generated!):
+JSON
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "regenesis:blocks/sapling_pine"
+    }
+}
+F. Blok kierunkowy — Szybki Piec (fast_furnace)
+Piec obraca się w stronę gracza (FACING), dlatego w blockstates definiujemy 4 kierunki:
+assets/regenesis/blockstates/fast_furnace.json:
+JSON
+{
+    "variants": {
+        "facing=north": { "model": "regenesis:fast_furnace" },
+        "facing=east":  { "model": "regenesis:fast_furnace", "y": 90 },
+        "facing=south": { "model": "regenesis:fast_furnace", "y": 180 },
+        "facing=west":  { "model": "regenesis:fast_furnace", "y": 270 }
+    }
+}
+assets/regenesis/models/block/fast_furnace.json:
+JSON
+{
+    "parent": "block/orientable",
+    "textures": {
+        "top": "regenesis:blocks/fast_furnace_top",
+        "front": "regenesis:blocks/fast_furnace_front",
+        "side": "regenesis:blocks/fast_furnace_side"
+    }
+}
+assets/regenesis/models/item/fast_furnace.json:
+JSON
+{
+    "parent": "regenesis:block/fast_furnace"
+}
+G. Receptury craftingowe (assets/regenesis/recipes/)
+Każda receptura to osobny plik .json (nazwa pliku jest dowolna, np. planks_from_log.json, fast_furnace.json).
+Bezkształtna (1 pień → 4 deski):
+JSON
+{
+    "type": "minecraft:crafting_shapeless",
+    "ingredients": [
+        { "item": "regenesis:log_pine" }
+    ],
+    "result": {
+        "item": "regenesis:planks_pine",
+        "count": 4
+    }
+}
+Kształtowa (Szybki piec z żelaza i zwykłego pieca):
+JSON
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "III",
+        "IFI",
+        "III"
+    ],
+    "key": {
+        "I": { "item": "minecraft:iron_ingot" },
+        "F": { "item": "minecraft:furnace" }
+    },
+    "result": {
+        "item": "regenesis:fast_furnace"
+    }
+}
+H. Nazwy w grze (assets/regenesis/lang/en_us.lang)
+Pamiętaj: bez spacji wokół znaku = i bez cudzysłowów!
+Lang
+itemGroup.regenesis_tab=ReGenesis
+
+item.pine_cone.name=Pine Cone
+
+tile.log_pine.name=Pine Log
+tile.leaves_pine.name=Pine Leaves
+tile.sapling_pine.name=Pine Sapling
+tile.planks_pine.name=Pine Planks
+tile.fast_furnace.name=Fast Furnace
+
+enchantment.vampirism=Vampirism
+4. Jak DODAWAC nowe rzeczy (Checklista)
+Dodanie nowego prostego Itema (np. ruby)
+Otwórz init/ModItems.java i dopisz jedną linijkę:
+Java
+public static final Item RUBY = new ItemBase("ruby");
+Wrzuć teksturę assets/regenesis/textures/items/ruby.png.
+Utwórz assets/regenesis/models/item/ruby.json.
+Dopisz item.ruby.name=Ruby w lang/en_us.lang.
+Gotowe — automatycznie pojawi się w grze i w zakładce Creative!
+Dodanie nowego prostego Bloku (np. ruby_ore)
+Otwórz init/ModBlocks.java i dopisz:
+Java
+public static final Block RUBY_ORE = new BlockBase("ruby_ore", Material.ROCK)
+        .setHardness(3.0F).setResistance(5.0F);
+Wrzuć teksturę assets/regenesis/textures/blocks/ruby_ore.png.
+Utwórz 3 pliki .json: blockstates/ruby_ore.json, models/block/ruby_ore.json, models/item/ruby_ore.json.
+Dopisz tile.ruby_ore.name=Ruby Ore w lang/en_us.lang.
+Dodanie nowej Struktury (zbudowanej w grze!)
+Uruchom Minecrafta w trybie Creative i wpisz /give @p minecraft:structure_block.
+Zbuduj budowlę (maks. 32x32x32 bloki).
+Postaw Structure Block, przełącz na tryb SAVE, ustaw wymiary tak, aby ramka objęła budowlę, wpisz nazwę np. tower i kliknij SAVE.
+Wejdź do folderu ze swoim zapisem świata (run/saves/<NazwaSwiata>/structures/), skopiuj plik tower.nbt i wklej go do src/main/resources/assets/regenesis/structures/tower.nbt.
+W world/gen/WorldGenHandler.java utwórz new WorldGenStructure("tower") i wywołaj go w wybranym biomie.
+Dodanie nowego Biomu lub Enchantu
+Biom: Skopiuj BiomePineForest.java jako np. BiomeDesertCanyon.java, zmień parametry (setTemperature, topBlock, fillerBlock), a następnie dodaj i zarejestruj w init/ModBiomes.java.
+Enchant: Skopiuj EnchantmentVampirism.java, zmień setName/setRegistryName, dodaj do init/ModEnchantments.java i wpisz nazwę do en_us.lang.
+5. Jak EDYTOWAĆ istniejące rzeczy?
+Zmiana szybkości pieca: Otwórz TileEntityBlastFurnace.java i zmień wartość totalCookTime = 80; (20 ticków = 1 sekunda; 40 = 2s; 200 = zwykły piec).
+Zmiana wyglądu/wielkości drzewa: Otwórz WorldGenPineTree.java i edytuj height, kształt korony albo podmień LOG/LEAVES na inne bloki.
+Zmiana właściwości bloku (twardość, wymagane narzędzie, światło):
+Własności możesz dopisywać łańcuchowo lub w konstruktorze klasy bloku:
+.setHardness(3.0F) — jak długo się kopie (kamień = 1.5, obsydian = 50).
+.setResistance(10.0F) — odporność na wybuchy TNT.
+.setLightLevel(1.0F) — świecenie bloku (od 0.0F do 1.0F, gdzie 1.0F = jasność 15, jak pochodnia).
+setHarvestLevel("pickaxe", 2); — w konstruktorze bloku: wymaga żelaznego kilofa (0=drewno, 1=kamień, 2=żelazo, 3=diament; narzędzia: "pickaxe", "axe", "shovel").
+Edycja tekstury: Po prostu nadpisz plik .png w textures/. Jeśli gra jest uruchomiona w trybie debug, wciśnij F3 + T w grze — przeładuje tekstury i pliki JSON bez restartowania Minecrafta!
+6. Jak BEZPIECZNIE USUWAĆ rzeczy?
+Jeśli usuwasz blok lub item (np. ruby_ore), usuń go ze wszystkich miejsc po kolei, żeby nie zostały „śmieci” powodujące błędy w konsoli:
+Kod: Usuń pole z ModBlocks / ModItems / ModBiomes / ModEnchantments. Jeśli element miał własną dedykowaną klasę (i nie używa jej nic innego), usuń plik .java.
+Receptury: Sprawdź ModRecipes.java oraz folder recipes/*.json — usuń lub edytuj receptury, które używają usuniętego itemu (inaczej Forge rzuci błąd przy starcie!).
+Zasoby: Usuń powiązane pliki z blockstates/, models/block/, models/item/, textures/ oraz linijkę z lang/en_us.lang.
+Zapisy gry (Saves): Jeśli usuwasz blok/biom, który był już użyty na jakimś testowym świecie w folderze run/saves/, po załadowaniu świata Forge wyświetli komunikat o brakującym ID (wystarczy kliknąć Confirm albo stworzyć nowy świat testowy).
+7. Najczęstsze błędy i szybkie rozwiązywanie problemów
+Fioletowo-czarny kwadrat w świecie lub w ręce:
+Sprawdź konsolę (okno Run w IntelliJ) — przewiń w górę i szukaj słów ModelLoader lub FileNotFoundException. Konsola dokładnie napisze, jakiego pliku i w jakiej ścieżce zabrakło.
+Zobacz, czy nazwa w setRegistryName("...") jest co do znaku identyczna z nazwą pliku .json.
+Zobacz, czy folder assets/ ma podfolder o dokładnie takiej nazwie, jak Reference.MODID.
+Sprawdź poprawność składni JSON (częsty błąd: nadmiarowy przecinek , po ostatnim elemencie przed }).
+Blok w świecie wygląda dobrze, ale w ekwipunku jest fioletowo-czarnym klockiem:
+Zapomniałeś utworzyć assets/regenesis/models/item/<nazwa_bloku>.json.
+Liście mają czarne dziury zamiast przezroczystości:
+Upewnij się, że plik leaves_pine.png ma kanał alfa (przezroczyste tło, a nie białe/czarne), a w klasie BlockPineLeaves są metody isOpaqueCube() -> false oraz getBlockLayer() -> BlockRenderLayer.CUTOUT_MIPPED.
+Nie wyświetlają się poprawne nazwy (widać np. tile.log_pine.name zamiast Pine Log):
+Plik en_us.lang leży w złym miejscu (musi być w src/main/resources/assets/regenesis/lang/en_us.lang) albo ma spacje przed/po znaku =.

@@ -1,12 +1,16 @@
-[{
-	"modid": "modid",
-	"name": "Mod Name",
-	"version": "1.0.0",
-	"mcversion": "1.12.2",
-	"description": "",
-	"authorList": [""],
-	"credits": "",
-	"url": "",
-	"updateJSON": "",
-	"logoFile": ""
-}]
+[
+	{
+		"modid": "regenesis",
+		"name": "ReGenesis",
+		"description": "Opis mojego moda",
+		"version": "1.0.0",
+		"mcversion": "1.12.2",
+		"url": "",
+		"updateUrl": "",
+		"authorList": ["cosy"],
+		"credits": "",
+		"logoFile": "",
+		"screenshots": [],
+		"dependencies": []
+	}
+]
