@@ -5,43 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c5b05db9-b003-4e19-ae88-050fb38e90a7" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/blocks/BlockBase.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/blocks/BlockBlastFurnace.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/blocks/trees/BlockPineLeaves.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/blocks/trees/BlockPineLog.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/blocks/trees/BlockPineSapling.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/client/ClientModelHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/client/gui/GuiBlastFurnace.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/enchantments/EnchantmentVampirism.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/init/ModBiomes.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/init/ModBlocks.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/init/ModEnchantments.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/init/ModItems.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/init/ModRecipes.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/init/RegistryHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/inventory/ContainerFastFurnace.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/inventory/GuiHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/items/ItemBase.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/tileentity/TileEntityBlastFurnace.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/util/ModTabs.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/util/Reference.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/world/biomes/BiomePineForest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/world/gen/WorldGenHandler.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/world/gen/WorldGenPineTree.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/world/gen/WorldGenStructure.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/Map" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/lang/en_us.lang" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/checksums/checksums.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/checksums/sha1-checksums.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/executionHistory/executionHistory.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/resourceHashesCache.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/reports/problems/problems-report.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/ReGenesis.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/ReGenesis.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/mcmod.info" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/mcmod.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
