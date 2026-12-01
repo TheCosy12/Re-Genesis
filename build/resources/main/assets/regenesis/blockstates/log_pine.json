@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "axis=y":    { "model": "regenesis:log_pine" },
+    "axis=z":    { "model": "regenesis:log_pine", "x": 90 },
+    "axis=x":    { "model": "regenesis:log_pine", "x": 90, "y": 90 },
+    "axis=none": { "model": "regenesis:log_pine_all" }
+  }
+}

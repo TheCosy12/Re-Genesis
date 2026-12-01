@@ -1,0 +1,4 @@
+{
+  "parent": "block/cross",
+  "textures": { "cross": "regenesis:blocks/sapling_pine" }
+}

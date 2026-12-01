@@ -1,0 +1,4 @@
+{
+  "parent": "block/leaves",
+  "textures": { "all": "regenesis:blocks/leaves_pine" }
+}

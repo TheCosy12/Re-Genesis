@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_column",
+  "textures": {
+    "end": "regenesis:blocks/log_pine_top",
+    "side": "regenesis:blocks/log_pine"
+  }
+}

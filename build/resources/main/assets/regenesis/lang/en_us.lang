@@ -1,5 +1,8 @@
-itemGroup.regenesis=ReGenesis
-tile.regenesis.custom_log.name=Pine Log
-tile.regenesis.custom_leaves.name=Pine Leaves
-tile.regenesis.custom_sapling.name=Pine Sapling
-item.regenesis.magic_leaf.name=Magic Leaf
+itemGroup.regenesis_tab=ReGenesis
+tile.log_pine.name=Pine Log
+tile.leaves_pine.name=Pine Leaves
+tile.sapling_pine.name=Pine Sapling
+tile.planks_pine.name=Pine Planks
+tile.blast_furnace.name=Fast Furnace
+item.pine_cone.name=Pine Cone
+enchantment.vampirism=Vampirism
