@@ -1,84 +1,84 @@
-[13:50:07] [main/INFO] [GradleStart]: userProperties: {}
-[13:50:07] [main/INFO] [GradleStart]: assetsDir: C:\Users\sewer\.gradle\caches\retro_futura_gradle\assets
-[13:50:07] [main/INFO] [GradleStart]: assetIndex: 1.12.2
-[13:50:07] [main/INFO] [GradleStart]: version: FML_DEV
-[13:50:07] [main/INFO] [GradleStart]: username: Developer
-[13:50:07] [main/INFO] [GradleStart]: Extra: [--gameDir, C:\Users\sewer\Desktop\ReGenesis\run, --uuid, 31c4910d-9b69-4725-8969-9ed53ac8a7dc]
-[13:50:08] [main/INFO] [GradleStart]: Found and added coremod: com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
-[13:50:08] [main/INFO] [GradleStart]: Found and added coremod: com.cleanroommc.stripforgereq.StripLatestForgeRequirements
-[13:50:08] [main/INFO] [GradleStart]: Found and added coremod: zone.rong.mixinbooter.MixinBooterPlugin
-[13:50:08] [main/INFO] [GradleStart]: Found and added cascading tweaker: org.spongepowered.asm.launch.MixinTweaker
-[13:50:08] [main/INFO] [GradleStart]: Running with arguments: [--userProperties, {}, --assetsDir, C:\Users\sewer\.gradle\caches\retro_futura_gradle\assets, --assetIndex, 1.12.2, --accessToken{REDACTED}, --version, FML_DEV, --username, Developer, --tweakClass, net.minecraftforge.fml.common.launcher.FMLTweaker, --gameDir, C:\Users\sewer\Desktop\ReGenesis\run, --uuid, 31c4910d-9b69-4725-8969-9ed53ac8a7dc, --tweakClass, org.spongepowered.asm.launch.MixinTweaker, --tweakClass, net.minecraftforge.gradle.tweakers.CoremodTweaker]
-[13:50:08] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Loading tweak class name org.spongepowered.asm.launch.MixinTweaker
-[13:50:08] [main/INFO] [mixin]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=file:/C:/Users/sewer/.gradle/caches/modules-2/files-2.1/zone.rong/mixinbooter/9.1/bbf73abfc0099e9e475f8f8303f3d5139a4a69af/mixinbooter-9.1.jar Service=LaunchWrapper Env=CLIENT
-[13:50:08] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.gradle.tweakers.CoremodTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLTweaker
-[13:50:08] [main/INFO] [FML]: Forge Mod Loader version 14.23.5.2847 for Minecraft 1.12.2 loading
-[13:50:08] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Windows 11:amd64:10.0, installed at C:\Users\sewer\.gradle\jdks\azul_systems__inc_-8-amd64-windows.2\jre
-[13:50:08] [main/ERROR] [FML]: Apache Maven library folder was not in the format expected. Using default libraries directory.
-[13:50:08] [main/ERROR] [FML]: Full: C:\Users\sewer\.gradle\caches\modules-2\files-2.1\org.apache.maven\maven-artifact\3.5.3\7dc72b6d6d8a6dced3d294ed54c2cc3515ade9f4\maven-artifact-3.5.3.jar
-[13:50:08] [main/ERROR] [FML]: Trimmed: c:/users/sewer/.gradle/caches/modules-2/files-2.1/org.apache.maven/maven-artifact/3.5.3/
-[13:50:08] [main/INFO] [FML]: Managed to load a deobfuscated Minecraft name- we are in a deobfuscated environment. Skipping runtime deobfuscation
-[13:50:08] [main/INFO] [FML]: Detected deobfuscated environment, loading log configs for colored console logs.
-[13:50:08] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin), we are in deobf and it's a forge core plugin
-[13:50:08] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin), we are in deobf and it's a forge core plugin
-[13:50:08] [main/INFO] [FML]: Found a command line coremod : com.cleanroommc.stripforgereq.StripLatestForgeRequirements
-[13:50:08] [main/WARN] [FML]: The coremod com.cleanroommc.stripforgereq.StripLatestForgeRequirements does not have a MCVersion annotation, it may cause issues with this version of Minecraft
-[13:50:08] [main/INFO] [FML]: Ignoring missing certificate for coremod StripLatestForgeRequirements (com.cleanroommc.stripforgereq.StripLatestForgeRequirements), as this is probably a dev workspace
-[13:50:08] [main/INFO] [FML]: Found a command line coremod : com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
-[13:50:08] [main/WARN] [FML]: The coremod com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker does not have a MCVersion annotation, it may cause issues with this version of Minecraft
-[13:50:08] [main/INFO] [FML]: Ignoring missing certificate for coremod OSXNarratorBlocker (com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker), as this is probably a dev workspace
-[13:50:08] [main/INFO] [FML]: Found a command line coremod : zone.rong.mixinbooter.MixinBooterPlugin
-[13:50:08] [main/WARN] [FML]: The coremod zone.rong.mixinbooter.MixinBooterPlugin does not have a MCVersion annotation, it may cause issues with this version of Minecraft
-[13:50:08] [main/INFO] [FML]: Ignoring missing certificate for coremod MixinBooter (zone.rong.mixinbooter.MixinBooterPlugin), as this is probably a dev workspace
-[13:50:08] [main/INFO] [MixinBooter]: Initializing Mixins...
-[13:50:08] [main/INFO] [mixin]: Compatibility level set to JAVA_8
-[13:50:08] [main/INFO] [MixinBooter]: Initializing MixinExtras...
-[13:50:08] [main/INFO] [FML]: Searching C:\Users\sewer\Desktop\ReGenesis\run\mods for mods
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class org.spongepowered.asm.launch.MixinTweaker
-[13:50:08] [main/INFO] [mixin]: Initialised Mixin FML Remapper Adapter with net.minecraftforge.fml.common.asm.transformers.deobf.FMLDeobfuscatingRemapper@3bd418e4
-[13:50:08] [main/INFO] [mixin]: Initialised Legacy FML Dev Remapper
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.CoremodTweaker
-[13:50:08] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.fml.relauncher.FMLCorePlugin
-[13:50:08] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.classloading.FMLForgePlugin
-[13:50:08] [main/INFO] [GradleStart]: Injecting location in coremod com.cleanroommc.stripforgereq.StripLatestForgeRequirements
-[13:50:08] [main/INFO] [GradleStart]: Injecting location in coremod com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
-[13:50:08] [main/INFO] [GradleStart]: Injecting location in coremod zone.rong.mixinbooter.MixinBooterPlugin
-[13:50:08] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Loading tweak class name org.spongepowered.asm.mixin.EnvironmentStateTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.gradle.tweakers.AccessTransformerTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
-[13:50:08] [main/INFO] [MixinBooter]: Grabbing class com.cleanroommc.stripforgereq.StripLatestForgeRequirements for its mixins.
-[13:50:08] [main/INFO] [MixinBooter]: Grabbing class com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker for its mixins.
-[13:50:08] [main/INFO] [MixinBooter]: Adding mixins.striplatestforgerequirements.json mixin configuration.
-[13:50:08] [main/INFO] [MixinBooter]: Adding mixins.osxnarratorblocker.json mixin configuration.
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
-[13:50:08] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class org.spongepowered.asm.mixin.EnvironmentStateTweaker
-[13:50:08] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
-[13:50:09] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.AccessTransformerTweaker
-[13:50:09] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker
-[13:50:09] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker
-[13:50:09] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}
-[13:50:09] [Client thread/INFO] [net.minecraft.client.Minecraft]: Setting user: Developer
-[13:50:10] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:
-[13:50:10] [Client thread/INFO] [net.minecraft.client.Minecraft]: LWJGL Version: 2.9.4
-[13:50:11] [Client thread/INFO] [MixinExtras|Service]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.5).
-[13:50:11] [Client thread/INFO] [FML]: -- System Details --
+[13:56:22] [main/INFO] [GradleStart]: userProperties: {}
+[13:56:22] [main/INFO] [GradleStart]: assetsDir: C:\Users\sewer\.gradle\caches\retro_futura_gradle\assets
+[13:56:22] [main/INFO] [GradleStart]: assetIndex: 1.12.2
+[13:56:22] [main/INFO] [GradleStart]: version: FML_DEV
+[13:56:22] [main/INFO] [GradleStart]: username: Developer
+[13:56:22] [main/INFO] [GradleStart]: Extra: [--gameDir, C:\Users\sewer\Desktop\ReGenesis\run, --uuid, 31c4910d-9b69-4725-8969-9ed53ac8a7dc]
+[13:56:22] [main/INFO] [GradleStart]: Found and added coremod: com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
+[13:56:22] [main/INFO] [GradleStart]: Found and added coremod: com.cleanroommc.stripforgereq.StripLatestForgeRequirements
+[13:56:22] [main/INFO] [GradleStart]: Found and added coremod: zone.rong.mixinbooter.MixinBooterPlugin
+[13:56:22] [main/INFO] [GradleStart]: Found and added cascading tweaker: org.spongepowered.asm.launch.MixinTweaker
+[13:56:22] [main/INFO] [GradleStart]: Running with arguments: [--userProperties, {}, --assetsDir, C:\Users\sewer\.gradle\caches\retro_futura_gradle\assets, --assetIndex, 1.12.2, --accessToken{REDACTED}, --version, FML_DEV, --username, Developer, --tweakClass, net.minecraftforge.fml.common.launcher.FMLTweaker, --gameDir, C:\Users\sewer\Desktop\ReGenesis\run, --uuid, 31c4910d-9b69-4725-8969-9ed53ac8a7dc, --tweakClass, org.spongepowered.asm.launch.MixinTweaker, --tweakClass, net.minecraftforge.gradle.tweakers.CoremodTweaker]
+[13:56:22] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Using primary tweak class name net.minecraftforge.fml.common.launcher.FMLTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Loading tweak class name org.spongepowered.asm.launch.MixinTweaker
+[13:56:22] [main/INFO] [mixin]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=file:/C:/Users/sewer/.gradle/caches/modules-2/files-2.1/zone.rong/mixinbooter/9.1/bbf73abfc0099e9e475f8f8303f3d5139a4a69af/mixinbooter-9.1.jar Service=LaunchWrapper Env=CLIENT
+[13:56:22] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.gradle.tweakers.CoremodTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLTweaker
+[13:56:22] [main/INFO] [FML]: Forge Mod Loader version 14.23.5.2847 for Minecraft 1.12.2 loading
+[13:56:22] [main/INFO] [FML]: Java is OpenJDK 64-Bit Server VM, version 1.8.0_514, running on Windows 11:amd64:10.0, installed at C:\Users\sewer\.gradle\jdks\azul_systems__inc_-8-amd64-windows.2\jre
+[13:56:22] [main/ERROR] [FML]: Apache Maven library folder was not in the format expected. Using default libraries directory.
+[13:56:22] [main/ERROR] [FML]: Full: C:\Users\sewer\.gradle\caches\modules-2\files-2.1\org.apache.maven\maven-artifact\3.5.3\7dc72b6d6d8a6dced3d294ed54c2cc3515ade9f4\maven-artifact-3.5.3.jar
+[13:56:22] [main/ERROR] [FML]: Trimmed: c:/users/sewer/.gradle/caches/modules-2/files-2.1/org.apache.maven/maven-artifact/3.5.3/
+[13:56:22] [main/INFO] [FML]: Managed to load a deobfuscated Minecraft name- we are in a deobfuscated environment. Skipping runtime deobfuscation
+[13:56:22] [main/INFO] [FML]: Detected deobfuscated environment, loading log configs for colored console logs.
+[13:56:22] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLCorePlugin (net.minecraftforge.fml.relauncher.FMLCorePlugin), we are in deobf and it's a forge core plugin
+[13:56:22] [main/INFO] [FML]: Ignoring missing certificate for coremod FMLForgePlugin (net.minecraftforge.classloading.FMLForgePlugin), we are in deobf and it's a forge core plugin
+[13:56:22] [main/INFO] [FML]: Found a command line coremod : com.cleanroommc.stripforgereq.StripLatestForgeRequirements
+[13:56:22] [main/WARN] [FML]: The coremod com.cleanroommc.stripforgereq.StripLatestForgeRequirements does not have a MCVersion annotation, it may cause issues with this version of Minecraft
+[13:56:22] [main/INFO] [FML]: Ignoring missing certificate for coremod StripLatestForgeRequirements (com.cleanroommc.stripforgereq.StripLatestForgeRequirements), as this is probably a dev workspace
+[13:56:22] [main/INFO] [FML]: Found a command line coremod : com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
+[13:56:22] [main/WARN] [FML]: The coremod com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker does not have a MCVersion annotation, it may cause issues with this version of Minecraft
+[13:56:22] [main/INFO] [FML]: Ignoring missing certificate for coremod OSXNarratorBlocker (com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker), as this is probably a dev workspace
+[13:56:22] [main/INFO] [FML]: Found a command line coremod : zone.rong.mixinbooter.MixinBooterPlugin
+[13:56:22] [main/WARN] [FML]: The coremod zone.rong.mixinbooter.MixinBooterPlugin does not have a MCVersion annotation, it may cause issues with this version of Minecraft
+[13:56:22] [main/INFO] [FML]: Ignoring missing certificate for coremod MixinBooter (zone.rong.mixinbooter.MixinBooterPlugin), as this is probably a dev workspace
+[13:56:22] [main/INFO] [MixinBooter]: Initializing Mixins...
+[13:56:22] [main/INFO] [mixin]: Compatibility level set to JAVA_8
+[13:56:22] [main/INFO] [MixinBooter]: Initializing MixinExtras...
+[13:56:22] [main/INFO] [FML]: Searching C:\Users\sewer\Desktop\ReGenesis\run\mods for mods
+[13:56:22] [main/INFO] [LaunchWrapper]: Calling tweak class org.spongepowered.asm.launch.MixinTweaker
+[13:56:22] [main/INFO] [mixin]: Initialised Mixin FML Remapper Adapter with net.minecraftforge.fml.common.asm.transformers.deobf.FMLDeobfuscatingRemapper@3bd418e4
+[13:56:22] [main/INFO] [mixin]: Initialised Legacy FML Dev Remapper
+[13:56:22] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.CoremodTweaker
+[13:56:22] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.fml.relauncher.FMLCorePlugin
+[13:56:22] [main/INFO] [GradleStart]: Injecting location in coremod net.minecraftforge.classloading.FMLForgePlugin
+[13:56:22] [main/INFO] [GradleStart]: Injecting location in coremod com.cleanroommc.stripforgereq.StripLatestForgeRequirements
+[13:56:22] [main/INFO] [GradleStart]: Injecting location in coremod com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker
+[13:56:22] [main/INFO] [GradleStart]: Injecting location in coremod zone.rong.mixinbooter.MixinBooterPlugin
+[13:56:22] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Loading tweak class name org.spongepowered.asm.mixin.EnvironmentStateTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.gradle.tweakers.AccessTransformerTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLInjectionAndSortingTweaker
+[13:56:22] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[13:56:22] [main/INFO] [MixinBooter]: Grabbing class com.cleanroommc.stripforgereq.StripLatestForgeRequirements for its mixins.
+[13:56:22] [main/INFO] [MixinBooter]: Grabbing class com.cleanroommc.osxnarratorblocker.OSXNarratorBlocker for its mixins.
+[13:56:22] [main/INFO] [MixinBooter]: Adding mixins.striplatestforgerequirements.json mixin configuration.
+[13:56:22] [main/INFO] [MixinBooter]: Adding mixins.osxnarratorblocker.json mixin configuration.
+[13:56:22] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[13:56:23] [main/ERROR] [FML]: FML appears to be missing any signature data. This is not a good thing
+[13:56:23] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[13:56:23] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[13:56:23] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.relauncher.CoreModManager$FMLPluginWrapper
+[13:56:23] [main/INFO] [LaunchWrapper]: Calling tweak class org.spongepowered.asm.mixin.EnvironmentStateTweaker
+[13:56:23] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.FMLDeobfTweaker
+[13:56:23] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.gradle.tweakers.AccessTransformerTweaker
+[13:56:23] [main/INFO] [LaunchWrapper]: Loading tweak class name net.minecraftforge.fml.common.launcher.TerminalTweaker
+[13:56:23] [main/INFO] [LaunchWrapper]: Calling tweak class net.minecraftforge.fml.common.launcher.TerminalTweaker
+[13:56:23] [main/INFO] [LaunchWrapper]: Launching wrapped minecraft {net.minecraft.client.main.Main}
+[13:56:23] [Client thread/INFO] [net.minecraft.client.Minecraft]: Setting user: Developer
+[13:56:24] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:
+[13:56:24] [Client thread/INFO] [net.minecraft.client.Minecraft]: LWJGL Version: 2.9.4
+[13:56:25] [Client thread/INFO] [MixinExtras|Service]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.3.5).
+[13:56:25] [Client thread/INFO] [FML]: -- System Details --
 Details:
 	Minecraft Version: 1.12.2
 	Operating System: Windows 11 (amd64) version 10.0
 	Java Version: 1.8.0_514, Azul Systems, Inc.
 	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Azul Systems, Inc.
-	Memory: 858369056 bytes (818 MB) / 1297612800 bytes (1237 MB) up to 5726797824 bytes (5461 MB)
+	Memory: 857171608 bytes (817 MB) / 1297612800 bytes (1237 MB) up to 5726797824 bytes (5461 MB)
 	JVM Flags: 2 total; -Xms1G -Xmx6G
 	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
 	FML: 
@@ -89,102 +89,82 @@ OSXNarratorBlocker (osxnarratorblocker-1.0-dev.jar)
   
 MixinBooter (mixinbooter-9.1.jar)
   
-	GL info: ' Vendor: 'NVIDIA Corporation' Version: '4.6.0 NVIDIA 617.42' Renderer: 'NVIDIA GeForce RTX 5050/PCIe/SSE2'
-[13:50:11] [Client thread/INFO] [FML]: MinecraftForge v14.23.5.2847 Initialized
-[13:50:11] [Client thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients.
-[13:50:11] [Client thread/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient...
-[13:50:11] [Client thread/INFO] [FML]: Replaced 1227 ore ingredients
-[13:50:11] [Client thread/INFO] [MixinBooter]: Initializing MixinBooter's Mod Container.
-[13:50:11] [Client thread/INFO] [FML]: Searching C:\Users\sewer\Desktop\ReGenesis\run\mods for mods
-[13:50:12] [Client thread/INFO] [FML]: Forge Mod Loader has identified 6 mods to load
-[13:50:12] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, mixinbooter, FML, forge, regenesis] at CLIENT
-[13:50:12] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, mixinbooter, FML, forge, regenesis] at SERVER
-[13:50:12] [Client thread/INFO] [net.minecraft.client.resources.SimpleReloadableResourceManager]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:ReGenesis
-[13:50:12] [Client thread/INFO] [FML]: Processing ObjectHolder annotations
-[13:50:12] [Client thread/INFO] [FML]: Found 1168 ObjectHolder annotations
-[13:50:12] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotations
-[13:50:12] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotations
-[13:50:12] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0
-[13:50:12] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Starting version check at http://files.minecraftforge.net/maven/net/minecraftforge/forge/promotions_slim.json
-[13:50:12] [Client thread/INFO] [FML]: Applying holder lookups
-[13:50:12] [Client thread/INFO] [FML]: Holder lookups applied
-[13:50:12] [Client thread/INFO] [FML]: Applying holder lookups
-[13:50:12] [Client thread/INFO] [FML]: Holder lookups applied
-[13:50:12] [Client thread/INFO] [FML]: Applying holder lookups
-[13:50:12] [Client thread/INFO] [FML]: Holder lookups applied
-[13:50:12] [Client thread/INFO] [FML]: Applying holder lookups
-[13:50:12] [Client thread/INFO] [FML]: Holder lookups applied
-[13:50:12] [Client thread/INFO] [FML]: Injecting itemstacks
-[13:50:12] [Client thread/INFO] [FML]: Itemstack injection complete
-[13:50:13] [Thread-3/INFO] [FML]: Using sync timing. 200 frames of Display.update took 121473800 nanos
-[13:50:13] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Found status: OUTDATED Target: 14.23.5.2859
-[13:50:16] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Starting up SoundSystem...
-[13:50:17] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: Initializing LWJGL OpenAL
-[13:50:17] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
-[13:50:17] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: OpenAL initialized.
-[13:50:17] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Sound engine started
-[13:50:17] [Client thread/INFO] [FML]: Max texture size: 16384
-[13:50:17] [Client thread/INFO] [net.minecraft.client.renderer.texture.TextureMap]: Created: 512x512 textures-atlas
-[13:50:18] [Client thread/INFO] [FML]: Applying holder lookups
-[13:50:18] [Client thread/INFO] [FML]: Holder lookups applied
-[13:50:18] [Client thread/INFO] [FML]: Injecting itemstacks
-[13:50:18] [Client thread/INFO] [FML]: Itemstack injection complete
-[13:50:18] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 6 mods
-[13:50:18] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:
-[13:50:18] [Client thread/INFO] [com.mojang.text2speech.NarratorWindows]: Narrator library for x64 successfully loaded
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]: +=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]: The following texture errors were found.
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]: ==================================================
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]:   DOMAIN regenesis
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]: --------------------------------------------------
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]:   domain regenesis is missing 1 texture
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]:     domain regenesis has 1 location:
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]:       mod regenesis resources at C:\Users\sewer\Desktop\ReGenesis\build\libs\regenesis-A1-dev.jar
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]: -------------------------
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]:     The missing resources for domain regenesis are:
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]:       textures/items/pine_cone.png
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]: -------------------------
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]:     No other errors exist for domain regenesis
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]: ==================================================
-[13:50:18] [Client thread/ERROR] [FML.TEXTURE_ERRORS]: +=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=+=
-[13:50:19] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
-[13:50:20] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Starting integrated minecraft server version 1.12.2
-[13:50:20] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Generating keypair
-[13:50:20] [Server thread/INFO] [FML]: Injecting existing registry data into this server instance
-[13:50:20] [Server thread/INFO] [FML]: Applying holder lookups
-[13:50:20] [Server thread/INFO] [FML]: Holder lookups applied
-[13:50:20] [Server thread/INFO] [FML]: Loading dimension 0 (New World) (net.minecraft.server.integrated.IntegratedServer@706a8971)
-[13:50:21] [Server thread/INFO] [net.minecraft.advancements.AdvancementList]: Loaded 488 advancements
-[13:50:21] [Server thread/INFO] [FML]: Loading dimension -1 (New World) (net.minecraft.server.integrated.IntegratedServer@706a8971)
-[13:50:21] [Server thread/INFO] [FML]: Loading dimension 1 (New World) (net.minecraft.server.integrated.IntegratedServer@706a8971)
-[13:50:21] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Preparing start region for level 0
-[13:50:21] [Server thread/INFO] [FML]: Unloading dimension -1
-[13:50:21] [Server thread/INFO] [FML]: Unloading dimension 1
-[13:50:21] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Changing view distance to 12, from 10
-[13:50:22] [Netty Local Client IO #0/INFO] [FML]: Server protocol version 2
-[13:50:22] [Netty Server IO #1/INFO] [FML]: Client protocol version 2
-[13:50:22] [Netty Server IO #1/INFO] [FML]: Client attempting to join with 6 mods : minecraft@1.12.2,FML@8.0.99.99,forge@14.23.5.2847,mixinbooter@9.1,mcp@9.42,regenesis@a1
-[13:50:22] [Netty Local Client IO #0/INFO] [FML]: [Netty Local Client IO #0] Client side modded connection established
-[13:50:22] [Server thread/INFO] [FML]: [Server thread] Server side modded connection established
-[13:50:22] [Server thread/INFO] [net.minecraft.server.management.PlayerList]: Developer[local:E:28540587] logged in with entity id 317 at (110.45219258987612, 80.18044388380865, 296.3676282303783)
-[13:50:22] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Developer joined the game
-[13:50:23] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Saving and pausing game...
-[13:50:23] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving chunks for level 'New World'/overworld
-[13:50:23] [Client thread/INFO] [net.minecraft.advancements.AdvancementList]: Loaded 52 advancements
-[13:50:31] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Saving and pausing game...
-[13:50:31] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving chunks for level 'New World'/overworld
-[13:51:57] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Saving and pausing game...
-[13:51:57] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving chunks for level 'New World'/overworld
-[13:51:58] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Stopping server
-[13:51:58] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving players
-[13:51:58] [Server thread/INFO] [net.minecraft.network.NetHandlerPlayServer]: Developer lost connection: Disconnected
-[13:51:58] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Developer left the game
-[13:51:58] [Server thread/INFO] [net.minecraft.network.NetHandlerPlayServer]: Stopping singleplayer server as player logged out
-[13:51:58] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving worlds
-[13:51:58] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving chunks for level 'New World'/overworld
-[13:51:58] [Server thread/INFO] [FML]: Unloading dimension 0
-[13:51:58] [Server thread/INFO] [FML]: Applying holder lookups
-[13:51:58] [Server thread/INFO] [FML]: Holder lookups applied
-[13:51:59] [Client thread/INFO] [net.minecraft.client.Minecraft]: Stopping!
-[13:51:59] [Client thread/INFO] [net.minecraft.client.audio.SoundManager]: SoundSystem shutting down...
-[13:51:59] [Client thread/WARN] [net.minecraft.client.audio.SoundManager]: Author: Paul Lamb, www.paulscode.com
+	GL info: ' Vendor: 'NVIDIA Corporation' Version: '4.6.0 NVIDIA 621.47' Renderer: 'NVIDIA GeForce RTX 5050/PCIe/SSE2'
+[13:56:25] [Client thread/INFO] [FML]: MinecraftForge v14.23.5.2847 Initialized
+[13:56:25] [Client thread/INFO] [FML]: Starts to replace vanilla recipe ingredients with ore ingredients.
+[13:56:25] [Client thread/INFO] [FML]: Invalid recipe found with multiple oredict ingredients in the same ingredient...
+[13:56:25] [Client thread/INFO] [FML]: Replaced 1227 ore ingredients
+[13:56:25] [Client thread/INFO] [MixinBooter]: Initializing MixinBooter's Mod Container.
+[13:56:25] [Client thread/INFO] [FML]: Searching C:\Users\sewer\Desktop\ReGenesis\run\mods for mods
+[13:56:26] [Client thread/INFO] [FML]: Forge Mod Loader has identified 6 mods to load
+[13:56:26] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, mixinbooter, FML, forge, regenesis] at CLIENT
+[13:56:26] [Client thread/INFO] [FML]: Attempting connection with missing mods [minecraft, mcp, mixinbooter, FML, forge, regenesis] at SERVER
+[13:56:26] [Client thread/INFO] [net.minecraft.client.resources.SimpleReloadableResourceManager]: Reloading ResourceManager: Default, FMLFileResourcePack:Forge Mod Loader, FMLFileResourcePack:Minecraft Forge, FMLFileResourcePack:ReGenesis
+[13:56:26] [Client thread/INFO] [FML]: Processing ObjectHolder annotations
+[13:56:26] [Client thread/INFO] [FML]: Found 1168 ObjectHolder annotations
+[13:56:26] [Client thread/INFO] [FML]: Identifying ItemStackHolder annotations
+[13:56:26] [Client thread/INFO] [FML]: Found 0 ItemStackHolder annotations
+[13:56:26] [Client thread/INFO] [FML]: Configured a dormant chunk cache size of 0
+[13:56:26] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Starting version check at http://files.minecraftforge.net/maven/net/minecraftforge/forge/promotions_slim.json
+[13:56:26] [Client thread/INFO] [FML]: Applying holder lookups
+[13:56:26] [Client thread/INFO] [FML]: Holder lookups applied
+[13:56:26] [Client thread/INFO] [FML]: Applying holder lookups
+[13:56:26] [Client thread/INFO] [FML]: Holder lookups applied
+[13:56:26] [Client thread/INFO] [FML]: Applying holder lookups
+[13:56:26] [Client thread/INFO] [FML]: Holder lookups applied
+[13:56:26] [Client thread/INFO] [FML]: Applying holder lookups
+[13:56:26] [Client thread/INFO] [FML]: Holder lookups applied
+[13:56:26] [Client thread/INFO] [FML]: Injecting itemstacks
+[13:56:26] [Client thread/INFO] [FML]: Itemstack injection complete
+[13:56:27] [Forge Version Check/INFO] [forge.VersionCheck]: [forge] Found status: OUTDATED Target: 14.23.5.2859
+[13:56:27] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Starting up SoundSystem...
+[13:56:27] [Thread-3/INFO] [FML]: Using sync timing. 200 frames of Display.update took 96780288 nanos
+[13:56:27] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: Initializing LWJGL OpenAL
+[13:56:27] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: (The LWJGL binding of OpenAL.  For more information, see http://www.lwjgl.org)
+[13:56:27] [Thread-5/INFO] [net.minecraft.client.audio.SoundManager]: OpenAL initialized.
+[13:56:28] [Sound Library Loader/INFO] [net.minecraft.client.audio.SoundManager]: Sound engine started
+[13:56:28] [Client thread/INFO] [FML]: Max texture size: 16384
+[13:56:28] [Client thread/INFO] [net.minecraft.client.renderer.texture.TextureMap]: Created: 512x512 textures-atlas
+[13:56:29] [Client thread/INFO] [FML]: Applying holder lookups
+[13:56:29] [Client thread/INFO] [FML]: Holder lookups applied
+[13:56:29] [Client thread/INFO] [FML]: Injecting itemstacks
+[13:56:29] [Client thread/INFO] [FML]: Itemstack injection complete
+[13:56:29] [Client thread/INFO] [FML]: Forge Mod Loader has successfully loaded 6 mods
+[13:56:29] [Client thread/WARN] [net.minecraft.client.settings.GameSettings]: Skipping bad option: lastServer:
+[13:56:29] [Client thread/INFO] [com.mojang.text2speech.NarratorWindows]: Narrator library for x64 successfully loaded
+[13:56:29] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
+[13:57:23] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Starting integrated minecraft server version 1.12.2
+[13:57:23] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Generating keypair
+[13:57:24] [Server thread/INFO] [FML]: Injecting existing registry data into this server instance
+[13:57:24] [Server thread/INFO] [FML]: Applying holder lookups
+[13:57:24] [Server thread/INFO] [FML]: Holder lookups applied
+[13:57:24] [Server thread/INFO] [FML]: Loading dimension 0 (New Worldjess is a name) (net.minecraft.server.integrated.IntegratedServer@5063cfb9)
+[13:57:24] [Server thread/INFO] [net.minecraft.advancements.AdvancementList]: Loaded 488 advancements
+[13:57:24] [Server thread/INFO] [FML]: Loading dimension -1 (New Worldjess is a name) (net.minecraft.server.integrated.IntegratedServer@5063cfb9)
+[13:57:24] [Server thread/INFO] [FML]: Loading dimension 1 (New Worldjess is a name) (net.minecraft.server.integrated.IntegratedServer@5063cfb9)
+[13:57:24] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Preparing start region for level 0
+[13:57:25] [Server thread/INFO] [FML]: Unloading dimension -1
+[13:57:25] [Server thread/INFO] [FML]: Unloading dimension 1
+[13:57:25] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Changing view distance to 8, from 10
+[13:57:25] [Netty Local Client IO #0/INFO] [FML]: Server protocol version 2
+[13:57:25] [Netty Server IO #1/INFO] [FML]: Client protocol version 2
+[13:57:25] [Netty Server IO #1/INFO] [FML]: Client attempting to join with 6 mods : minecraft@1.12.2,FML@8.0.99.99,forge@14.23.5.2847,mixinbooter@9.1,mcp@9.42,regenesis@a1
+[13:57:25] [Netty Local Client IO #0/INFO] [FML]: [Netty Local Client IO #0] Client side modded connection established
+[13:57:25] [Server thread/INFO] [FML]: [Server thread] Server side modded connection established
+[13:57:25] [Server thread/INFO] [net.minecraft.server.management.PlayerList]: Developer[local:E:792bf5cf] logged in with entity id 287 at (2.4424892229789164, 64.0, 387.6571763578104)
+[13:57:25] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Developer joined the game
+[13:57:26] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Saving and pausing game...
+[13:57:26] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving chunks for level 'New Worldjess is a name'/overworld
+[13:57:26] [Client thread/INFO] [net.minecraft.advancements.AdvancementList]: Loaded 30 advancements
+[13:57:29] [Server thread/INFO] [net.minecraft.server.integrated.IntegratedServer]: Saving and pausing game...
+[13:57:29] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving chunks for level 'New Worldjess is a name'/overworld
+[13:57:30] [Client thread/INFO] [net.minecraft.client.Minecraft]: Stopping!
+[13:57:30] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Stopping server
+[13:57:30] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving players
+[13:57:30] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving worlds
+[13:57:30] [Server thread/INFO] [net.minecraft.server.MinecraftServer]: Saving chunks for level 'New Worldjess is a name'/overworld
+[13:57:30] [Server thread/INFO] [FML]: Unloading dimension 0
+[13:57:30] [Server thread/INFO] [FML]: Applying holder lookups
+[13:57:30] [Server thread/INFO] [FML]: Holder lookups applied
+[13:57:30] [Client thread/INFO] [net.minecraft.client.audio.SoundManager]: SoundSystem shutting down...
+[13:57:31] [Client thread/WARN] [net.minecraft.client.audio.SoundManager]: Author: Paul Lamb, www.paulscode.com

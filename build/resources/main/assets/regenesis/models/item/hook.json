@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": { "layer0": "regenesis:items/hook" },
+  "overrides": [
+    { "predicate": { "regenesis:cast": 1 }, "model": "regenesis:item/hook_cast" }
+  ]
+}

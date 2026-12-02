@@ -22,7 +22,7 @@ public class EnchantmentVampirism extends Enchantment {
     }
 
     @Override
-    public int getMaxLevel() { return 3; }
+    public int getMaxLevel() { return 1; }
 
     @Override
     public int getMinEnchantability(int enchantmentLevel) { return 10 + 10 * enchantmentLevel; }
