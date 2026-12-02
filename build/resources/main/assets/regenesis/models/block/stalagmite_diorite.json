@@ -1,0 +1,7 @@
+{
+  "parent": "regenesis:block/stalagmite_cross",
+  "textures": {
+    "bottom": "regenesis:blocks/stalagmite_diorite_bottom",
+    "top": "regenesis:blocks/stalagmite_diorite_top"
+  }
+}

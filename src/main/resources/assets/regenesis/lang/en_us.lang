@@ -29,3 +29,7 @@ item.hook.name=Hook
 item.hook.desc=Press R to pull yourself to a block up to 10 blocks away
 item.wings.name=Wings
 item.wings.desc=Hold Space in the air to fly slowly for 5 seconds, then glide down
+tile.stalagmite_stone.name=Stone Stalagmite
+tile.stalagmite_granite.name=Granite Stalagmite
+tile.stalagmite_diorite.name=Diorite Stalagmite
+tile.stalagmite_andesite.name=Andesite Stalagmite

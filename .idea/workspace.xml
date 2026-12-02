@@ -5,20 +5,178 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c5b05db9-b003-4e19-ae88-050fb38e90a7" name="Changes" comment="Initial commit">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/stalagmite/BlockStalagmite.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/stalagmite/StalagmiteClient.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/stalagmite/StalagmiteRegistry.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/stalagmite/StalagmiteWorldGen.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/stalagmite_andesite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/stalagmite_diorite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/stalagmite_granite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/stalagmite_stone.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/stalagmite_andesite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/stalagmite_cross.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/stalagmite_diorite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/stalagmite_granite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/stalagmite_stone.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/stalagmite_andesite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/stalagmite_diorite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/stalagmite_granite.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/stalagmite_stone.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/stalagmite_andesite_bottom.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/stalagmite_andesite_top.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/stalagmite_diorite_bottom.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/stalagmite_diorite_top.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/stalagmite_granite_bottom.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/stalagmite_granite_top.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/stalagmite_stone_bottom.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/stalagmite_stone_top.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/stalagmite_andesite.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/stalagmite_diorite.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/stalagmite_granite.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/stalagmite_stone.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/checksums/checksums.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/checksums/checksums.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/checksums/sha1-checksums.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/checksums/sha1-checksums.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/executionHistory/executionHistory.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/executionHistory/executionHistory.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/executionHistory/executionHistory.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/resourceHashesCache.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/hook.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/hook.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/hook_cast.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/hook_cast.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace_brawler.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace_brawler.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace_miner.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace_miner.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace_restoration.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace_restoration.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace_traveler.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/necklace_traveler.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring_earth.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring_earth.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring_fire.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring_fire.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring_water.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring_water.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring_wind.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/ring_wind.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/wings.png" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/wings.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/java/main/com/cosy/regenesisid/ReGenesis.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/main/com/cosy/regenesisid/ReGenesis.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/classes/java/main/com/cosy/regenesisid/util/Reference.class" beforeDir="false" afterPath="$PROJECT_DIR$/build/classes/java/main/com/cosy/regenesisid/util/Reference.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/libs/regenesis A1-dev.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/libs/regenesis A1-sources.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/libs/regenesis A1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/libs/regenesis-A1-dev.jar" beforeDir="false" afterPath="$PROJECT_DIR$/build/libs/regenesis-A1-dev.jar" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/libs/regenesis-A1-sources.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/libs/regenesis-A1.jar" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/reports/problems/problems-report.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/regenesis/lang/en_us.lang" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/regenesis/lang/en_us.lang" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/resources/main/mcmod.info" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/mcmod.info" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ItemAccessory.class.uniqueId2" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ItemHook.class.uniqueId3" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/ModItems.class.uniqueId1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/compileTransaction/stash-dir/SlotAccessory.class.uniqueId0" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/config/splash.properties" beforeDir="false" afterPath="$PROJECT_DIR$/run/config/splash.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-1.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-1.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-2.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-2.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-3.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-3.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-4.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-4.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-5.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-5.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-6.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-6.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-7.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-7.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug-1.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-1.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug-2.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-2.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug-3.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-3.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug-4.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-4.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug-5.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-5.log.gz" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/debug.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/logs/latest.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/latest.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/DIM-1/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/DIM-1/data/villages_nether.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/DIM-1/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/DIM1/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/DIM1/data/villages_end.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/DIM1/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/advancements/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/data/Mineshaft.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/data/Monument.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/data/villages.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/level.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/level.dat_old" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/playerdata/31c4910d-9b69-4725-8969-9ed53ac8a7dc.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/region/r.-1.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/region/r.-1.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/region/r.0.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/region/r.0.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/session.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World--/stats/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/DIM-1/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/DIM-1/data/villages_nether.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/DIM-1/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/DIM1/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/DIM1/data/villages_end.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/DIM1/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/advancements/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/data/Mineshaft.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/data/Monument.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/data/Village.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/data/villages.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/level.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/level.dat_old" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/playerdata/31c4910d-9b69-4725-8969-9ed53ac8a7dc.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-1.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-1.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-2.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-2.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-3.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-3.-2.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-3.-3.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-3.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-4.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-4.-2.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.-4.-3.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.0.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.0.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.1.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.1.1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.2.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.2.1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.3.1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.4.1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.4.2.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.5.1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/region/r.5.2.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/session.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World-/stats/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/advancements/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/advancements/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/data/Mineshaft.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/data/Mineshaft.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/data/Village.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/data/Village.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/data/villages.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/data/villages.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/icon.png" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/icon.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/level.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/level.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/level.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/level.dat_old" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/playerdata/31c4910d-9b69-4725-8969-9ed53ac8a7dc.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/31c4910d-9b69-4725-8969-9ed53ac8a7dc.dat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.-1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.-1.0.mca" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.-1.1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.0.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.0.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.0.0.mca" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.0.1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.0.1.mca" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.1.-1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.1.0.mca" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/session.lock" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/session.lock" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New World/stats/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/stats/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/DIM-1/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/DIM-1/data/villages_nether.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/DIM-1/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/DIM1/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/DIM1/data/villages_end.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/DIM1/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/advancements/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/data/capabilities.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/data/villages.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/forcedchunks.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/icon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/level.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/level.dat_old" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/playerdata/31c4910d-9b69-4725-8969-9ed53ac8a7dc.dat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/region/r.-1.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/region/r.-1.1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/region/r.0.0.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/region/r.0.1.mca" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/session.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/saves/New Worldjess is a name/stats/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/run/usercache.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/usercache.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/util/Reference.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/util/Reference.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/lang/en_us.lang" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/lang/en_us.lang" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -132,11 +290,11 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\models\item" />
+      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\models\block" />
+      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\blockstates" />
+      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\textures\blocks" />
       <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\textures\items" />
-      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\java\com\cosy\regenesisid\client" />
-      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\java\com\cosy\regenesisid\accessory" />
-      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\java\com\cosy\regenesisid\items" />
-      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\java\com\cosy\regenesisid\network" />
     </key>
   </component>
   <component name="RunManager" selected="Gradle.1. Run Client">
