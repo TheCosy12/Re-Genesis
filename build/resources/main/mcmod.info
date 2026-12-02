@@ -2,14 +2,14 @@
 	{
 		"modid": "regenesis",
 		"name": "ReGenesis",
-		"description": "Opis mojego moda",
-		"version": "1.0.0",
+		"description": "soon",
+		"version": "pre beta",
 		"mcversion": "1.12.2",
 		"url": "",
 		"updateUrl": "",
 		"authorList": ["cosy"],
 		"credits": "",
-		"logoFile": "",
+		"logoFile": "regenesis/textures/items/pine_cone",
 		"screenshots": [],
 		"dependencies": []
 	}
