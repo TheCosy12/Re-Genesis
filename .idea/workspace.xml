@@ -5,89 +5,61 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c5b05db9-b003-4e19-ae88-050fb38e90a7" name="Changes" comment="Initial commit">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/ore/BlockOreVariant.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/ore/OreClient.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/cosy/regenesisid/ore/OreGenerator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_amethyst_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_coal_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_copper_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_diamond_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_emerald_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_gold_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_iron_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_jade_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_lapis_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/blockstates/sandstone_hardened_redstone_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_amethyst_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_coal_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_copper_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_diamond_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_emerald_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_gold_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_iron_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_jade_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_lapis_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/block/sandstone_hardened_redstone_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_amethyst_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_coal_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_copper_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_diamond_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_emerald_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_gold_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_iron_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_jade_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_lapis_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/sandstone_hardened_redstone_ore.json" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_amethyst_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_coal_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_copper_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_diamond_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_emerald_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_gold_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_iron_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_jade_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_lapis_ore.png" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/blocks/sandstone_hardened_redstone_ore.png" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/executionHistory/executionHistory.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/executionHistory/executionHistory.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/fileHashes.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/resourceHashesCache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/9.7.0/fileHashes/resourceHashesCache.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" beforeDir="false" afterPath="$PROJECT_DIR$/.gradle/buildOutputCleanup/buildOutputCleanup.lock" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_axe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_boots.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_chestplate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_helmet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_hoe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_leggings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_pickaxe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_shovel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/amethyst_sword.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_axe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_boots.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_chestplate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_helmet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_hoe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_leggings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_pickaxe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_shovel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/copper_sword.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_axe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_boots.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_chestplate.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_helmet.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_hoe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_leggings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_pickaxe.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_shovel.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/models/item/jade_sword.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_axe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_boots.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_chestplate.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_helmet.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_hoe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_leggings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_pickaxe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_shovel.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/amethyst_sword.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_axe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_boots.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_chestplate.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_helmet.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_hoe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_leggings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_pickaxe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_shovel.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/copper_sword.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_axe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_boots.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_chestplate.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_helmet.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_hoe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_leggings.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_pickaxe.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_shovel.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/textures/items/jade_sword.png" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/libs/regenesis-A1-dev.jar" beforeDir="false" afterPath="$PROJECT_DIR$/build/libs/regenesis-A1-dev.jar" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/reports/problems/problems-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/build/reports/problems/problems-report.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/resources/main/assets/regenesis/lang/en_us.lang" beforeDir="false" afterPath="$PROJECT_DIR$/build/resources/main/assets/regenesis/lang/en_us.lang" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" beforeDir="false" afterPath="$PROJECT_DIR$/build/tmp/compileJava/previous-compilation-data.bin" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/config/splash.properties" beforeDir="false" afterPath="$PROJECT_DIR$/run/config/splash.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-1.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-1.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-2.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-2.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-3.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-3.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-4.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-4.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-5.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-5.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-6.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/2026-12-02-6.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/2026-12-02-7.log.gz" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-1.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-1.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-2.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-2.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-3.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-3.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-4.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-4.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug-5.log.gz" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug-5.log.gz" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/debug.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/debug.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/logs/latest.log" beforeDir="false" afterPath="$PROJECT_DIR$/run/logs/latest.log" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/level.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/level.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/level.dat_old" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/level.dat_old" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/playerdata/31c4910d-9b69-4725-8969-9ed53ac8a7dc.dat" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/playerdata/31c4910d-9b69-4725-8969-9ed53ac8a7dc.dat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.-1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.-1.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.0.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.0.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.0.1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.0.1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.1.0.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.1.0.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/region/r.1.1.mca" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/region/r.1.1.mca" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/session.lock" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/session.lock" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/saves/New World/stats/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/saves/New World/stats/31c4910d-9b69-4725-8969-9ed53ac8a7dc.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/run/usercache.json" beforeDir="false" afterPath="$PROJECT_DIR$/run/usercache.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/resources/assets/regenesis/lang/en_us.lang" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/assets/regenesis/lang/en_us.lang" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -202,11 +174,11 @@
 }</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\java\com\cosy\regenesisid\ore" />
-      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\java\com\cosy\regenesisid" />
-      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\textures\blocks" />
       <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\models\item" />
-      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\models\block" />
+      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis" />
+      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\textures\models" />
+      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\textures\items" />
+      <recent name="C:\Users\sewer\Desktop\ReGenesis\src\main\resources\assets\regenesis\textures" />
     </key>
   </component>
   <component name="RunManager" selected="Gradle.1. Run Client">

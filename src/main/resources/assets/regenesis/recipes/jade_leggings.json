@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "XXX",
+    "X X",
+    "X X"
+  ],
+  "key": {
+    "X": {
+      "item": "regenesis:jade"
+    }
+  },
+  "result": {
+    "item": "regenesis:jade_leggings"
+  }
+}

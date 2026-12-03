@@ -1,12 +1,17 @@
 itemGroup.regenesis_tab=ReGenesis
+
 tile.log_pine.name=Pine Log
 tile.leaves_pine.name=Pine Leaves
 tile.sapling_pine.name=Pine Sapling
 tile.planks_pine.name=Pine Planks
-tile.blast_furnace.name=Fast Furnace
 item.pine_cone.name=Pine Cone
+
+tile.blast_furnace.name=Fast Furnace
+
 enchantment.vampirism=Vampirism
+
 tile.flower2.poppy.name=Rose
+
 item.ring_fire.name=Ring of Fire
 item.ring_fire.desc=20% chance to set enemies on fire
 item.ring_water.name=Ring of Water
@@ -29,10 +34,12 @@ item.hook.name=Hook
 item.hook.desc=Press R to pull yourself to a block up to 10 blocks away
 item.wings.name=Wings
 item.wings.desc=Hold Space in the air to fly slowly for 5 seconds, then glide down
+
 tile.stalagmite_stone.name=Stone Stalagmite
 tile.stalagmite_granite.name=Granite Stalagmite
 tile.stalagmite_diorite.name=Diorite Stalagmite
 tile.stalagmite_andesite.name=Andesite Stalagmite
+
 tile.sandstone_hardened.name=Hardened Sandstone
 tile.sandstone_hardened_coal_ore.name=Hardened Sandstone Coal Ore
 tile.sandstone_hardened_iron_ore.name=Hardened Sandstone Iron Ore
@@ -79,4 +86,33 @@ tile.andesite_amethyst_ore.name=Andesite Amethyst Ore
 item.jade.name=Jade
 item.copper_ingot.name=Copper Ingot
 item.amethyst_shard.name=Amethyst Shard
+
+item.copper_pickaxe.name=Copper Pickaxe
+item.copper_axe.name=Copper Axe
+item.copper_shovel.name=Copper Shovel
+item.copper_hoe.name=Copper Hoe
+item.copper_sword.name=Copper Sword
+item.copper_helmet.name=Copper Helmet
+item.copper_chestplate.name=Copper Chestplate
+item.copper_leggings.name=Copper Leggings
+item.copper_boots.name=Copper Boots
+item.amethyst_pickaxe.name=Amethyst Pickaxe
+item.amethyst_axe.name=Amethyst Axe
+item.amethyst_shovel.name=Amethyst Shovel
+item.amethyst_hoe.name=Amethyst Hoe
+item.amethyst_sword.name=Amethyst Sword
+item.amethyst_helmet.name=Amethyst Helmet
+item.amethyst_chestplate.name=Amethyst Chestplate
+item.amethyst_leggings.name=Amethyst Leggings
+item.amethyst_boots.name=Amethyst Boots
+item.jade_pickaxe.name=Jade Pickaxe
+item.jade_axe.name=Jade Axe
+item.jade_shovel.name=Jade Shovel
+item.jade_hoe.name=Jade Hoe
+item.jade_sword.name=Jade Sword
+item.jade_helmet.name=Jade Helmet
+item.jade_chestplate.name=Jade Chestplate
+item.jade_leggings.name=Jade Leggings
+item.jade_boots.name=Jade Boots
+
 
