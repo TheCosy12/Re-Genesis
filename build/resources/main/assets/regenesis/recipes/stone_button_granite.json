@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:stone",
+      "data": 1
+    }
+  ],
+  "result": {
+    "item": "minecraft:stone_button"
+  }
+}

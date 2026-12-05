@@ -1,6 +1,0 @@
-{
-  "parent": "block/cube_all",
-  "textures": {
-    "all": "regenesis:blocks/sandstone_deep_iron_ore"
-  }
-}

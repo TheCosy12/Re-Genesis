@@ -41,6 +41,14 @@ public class BlockOreVariant extends Block {
     }
 
     @Override
+    public int quantityDroppedWithBonus(int fortune, Random random) {
+        if (ore == OreType.IRON || ore == OreType.GOLD || ore == OreType.COPPER) {
+            return quantityDropped(random); // bez Fortune, jak w vanilli
+        }
+        return super.quantityDroppedWithBonus(fortune, random);
+    }
+
+    @Override
     public int damageDropped(IBlockState state) {
         return ore.getDropMeta();
     }

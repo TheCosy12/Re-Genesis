@@ -9,6 +9,7 @@ import com.cosy.regenesisid.util.Reference;
 import net.minecraft.block.BlockHorizontal;
 import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
+import net.minecraft.block.properties.PropertyBool;
 import net.minecraft.block.state.BlockStateContainer;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.entity.EntityLivingBase;
@@ -30,6 +31,12 @@ import javax.annotation.Nullable;
 
 public class BlockBlastFurnace extends BlockHorizontal {
 
+    /** true, gdy piec się pali (zmienia teksturę przodu i daje światło). */
+    public static final PropertyBool BURNING = PropertyBool.create("burning");
+
+    // Podczas zmiany stanu "pali się" nie wolno wyrzucać przedmiotów z pieca
+    private static boolean keepInventory = false;
+
     public BlockBlastFurnace(String name) {
         super(Material.ROCK);
         setRegistryName(name);
@@ -37,9 +44,31 @@ public class BlockBlastFurnace extends BlockHorizontal {
         setHardness(3.5F);
         setSoundType(SoundType.STONE);
         setCreativeTab(ModTabs.REGENESIS_TAB);
-        setDefaultState(this.blockState.getBaseState().withProperty(FACING, EnumFacing.NORTH));
+        setDefaultState(this.blockState.getBaseState().withProperty(FACING, EnumFacing.NORTH).withProperty(BURNING, false));
         ModBlocks.BLOCKS.add(this);
         ModItems.ITEMS.add(new ItemBlock(this).setRegistryName(name));
+    }
+
+    /** Włącza lub wyłącza stan "pali się" bez gubienia zawartości pieca. Wywołuje go TileEntityBlastFurnace. */
+    public static void setBurning(World world, BlockPos pos, boolean burning) {
+        IBlockState state = world.getBlockState(pos);
+        if (!(state.getBlock() instanceof BlockBlastFurnace) || state.getValue(BURNING) == burning) {
+            return;
+        }
+        TileEntity tileEntity = world.getTileEntity(pos);
+        keepInventory = true;
+        world.setBlockState(pos, state.withProperty(BURNING, burning), 3);
+        keepInventory = false;
+        if (tileEntity != null) {
+            tileEntity.validate();
+            world.setTileEntity(pos, tileEntity);
+        }
+    }
+
+    // Płonący piec świeci (poziom 13 jak zwykły piec)
+    @Override
+    public int getLightValue(IBlockState state) {
+        return state.getValue(BURNING) ? 13 : 0;
     }
 
     @Override
@@ -63,14 +92,16 @@ public class BlockBlastFurnace extends BlockHorizontal {
 
     @Override
     public void breakBlock(World worldIn, BlockPos pos, IBlockState state) {
-        TileEntity te = worldIn.getTileEntity(pos);
-        if (te instanceof TileEntityBlastFurnace) {
-            IItemHandler handler = te.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null);
-            if (handler != null) {
-                for (int i = 0; i < handler.getSlots(); i++) {
-                    ItemStack stack = handler.getStackInSlot(i);
-                    if (!stack.isEmpty()) {
-                        InventoryHelper.spawnItemStack(worldIn, pos.getX(), pos.getY(), pos.getZ(), stack);
+        if (!keepInventory) {
+            TileEntity te = worldIn.getTileEntity(pos);
+            if (te instanceof TileEntityBlastFurnace) {
+                IItemHandler handler = te.getCapability(CapabilityItemHandler.ITEM_HANDLER_CAPABILITY, null);
+                if (handler != null) {
+                    for (int i = 0; i < handler.getSlots(); i++) {
+                        ItemStack stack = handler.getStackInSlot(i);
+                        if (!stack.isEmpty()) {
+                            InventoryHelper.spawnItemStack(worldIn, pos.getX(), pos.getY(), pos.getZ(), stack);
+                        }
                     }
                 }
             }
@@ -85,17 +116,20 @@ public class BlockBlastFurnace extends BlockHorizontal {
 
     @Override
     protected BlockStateContainer createBlockState() {
-        return new BlockStateContainer(this, FACING);
+        return new BlockStateContainer(this, FACING, BURNING);
     }
 
+    // Zapis w świecie: bity 0-1 = kierunek, bit 2 = pali się (stare światy: zawsze zgaszony)
     @Override
     public IBlockState getStateFromMeta(int meta) {
-        return getDefaultState().withProperty(FACING, EnumFacing.byHorizontalIndex(meta));
+        return getDefaultState()
+                .withProperty(FACING, EnumFacing.byHorizontalIndex(meta & 3))
+                .withProperty(BURNING, (meta & 4) != 0);
     }
 
     @Override
     public int getMetaFromState(IBlockState state) {
-        return state.getValue(FACING).getHorizontalIndex();
+        return state.getValue(FACING).getHorizontalIndex() | (state.getValue(BURNING) ? 4 : 0);
     }
 
     @Override

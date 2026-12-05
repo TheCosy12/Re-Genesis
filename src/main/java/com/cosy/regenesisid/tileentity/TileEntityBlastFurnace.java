@@ -1,5 +1,6 @@
 package com.cosy.regenesisid.tileentity;
 
+import com.cosy.regenesisid.blocks.BlockBlastFurnace;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.crafting.FurnaceRecipes;
 import net.minecraft.nbt.NBTTagCompound;
@@ -24,6 +25,8 @@ public class TileEntityBlastFurnace extends TileEntity implements ITickable {
     public int currentBurnTime;
     public int cookTime;
     public final int totalCookTime = 80; // 80 ticków (4s) zamiast 200 (10s)
+
+    private boolean lit = false; // czy ostatnio ustawiliśmy blok jako "płonący"
 
     @Override
     public void update() {
@@ -57,6 +60,13 @@ public class TileEntityBlastFurnace extends TileEntity implements ITickable {
         } else if (cookTime > 0) {
             cookTime = 0;
             dirty = true;
+        }
+
+        // Tekstura i światło pieca zmieniają się, gdy zaczyna lub kończy się palenie
+        boolean burning = burnTime > 0;
+        if (burning != lit) {
+            lit = burning;
+            BlockBlastFurnace.setBurning(world, pos, burning);
         }
 
         if (dirty) markDirty();

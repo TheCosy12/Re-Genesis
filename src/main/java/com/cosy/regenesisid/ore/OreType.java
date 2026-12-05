@@ -49,8 +49,7 @@ public class OreType {
 
     public static final OreType LAPIS = new OreType("lapis").harvest(1)
             .drops(() -> Items.DYE, 4, 4, 8).xp(2, 5)
-            .vanilla(() -> Blocks.LAPIS_ORE).generate(0.6F, 5, 0, 32)
-            .noVariantIn(HostRock.GRANITE); // brak tekstury granite_lapis_ore
+            .vanilla(() -> Blocks.LAPIS_ORE).generate(0.6F, 5, 0, 32);
 
     // Szmaragd: 1 żyła (pojedynczy blok) na chunk, wysokości 1-16, w każdej skale i w każdym biomie
     public static final OreType EMERALD = new OreType("emerald").harvest(2)

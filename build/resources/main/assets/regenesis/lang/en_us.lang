@@ -115,4 +115,20 @@ item.jade_chestplate.name=Jade Chestplate
 item.jade_leggings.name=Jade Leggings
 item.jade_boots.name=Jade Boots
 
+tile.glow_shroom.name=Glow Shroom
+tile.ember_shroom.name=Ember Shroom
+tile.pale_shroom.name=Pale Shroom
+effect.spelunker=Spelunker
+potion.effect.spelunker=Spelunker Potion
+splash_potion.effect.spelunker=Splash Spelunker Potion
+lingering_potion.effect.spelunker=Lingering Spelunker Potion
+tipped_arrow.effect.spelunker=Arrow of Spelunking
+
+tile.granite_lapis_ore.name=Granite Lapis Lazuli Ore
+
+tile.stalagmite_sandstone_hardened.name=Hardened Sandstone Stalagmite
+
+tile.cracked_ice.name=Cracked Ice
+
+item.biome_locator.name=Biome Locator
 
