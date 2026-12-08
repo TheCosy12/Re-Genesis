@@ -132,3 +132,13 @@ tile.cracked_ice.name=Cracked Ice
 
 item.biome_locator.name=Biome Locator
 
+tile.crystal_of_redemption.name=Crystal of Redemption
+item.ring_soul.name=Soul Ring
+item.ring_soul.desc=On death it is destroyed and leaves a Crystal of Redemption holding 75% of your items
+
+tile.loot_pot.name=Clay Pot
+
+item.raw_iron.name=Raw Iron
+item.raw_gold.name=Raw Gold
+item.raw_copper.name=Raw Copper
+

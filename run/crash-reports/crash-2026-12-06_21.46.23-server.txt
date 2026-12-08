@@ -1,0 +1,79 @@
+---- Minecraft Crash Report ----
+// Hey, that tickles! Hehehe!
+
+Time: 12/6/26 9:46 PM
+Description: Exception in server tick loop
+
+com.google.common.util.concurrent.ExecutionError: java.lang.ExceptionInInitializerError
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2215)
+	at com.google.common.cache.LocalCache.get(LocalCache.java:4154)
+	at com.google.common.cache.LocalCache.getOrLoad(LocalCache.java:4158)
+	at com.google.common.cache.LocalCache$LocalLoadingCache.get(LocalCache.java:5147)
+	at com.google.common.cache.LocalCache$LocalLoadingCache.getUnchecked(LocalCache.java:5153)
+	at net.minecraft.world.storage.loot.LootTableManager.getLootTableFromLocation(LootTableManager.java:40)
+	at net.minecraft.world.storage.loot.LootTableManager.reloadLootTables(LootTableManager.java:49)
+	at net.minecraft.world.storage.loot.LootTableManager.<init>(LootTableManager.java:35)
+	at net.minecraft.world.WorldServer.init(WorldServer.java:160)
+	at net.minecraft.server.integrated.IntegratedServer.loadAllWorlds(IntegratedServer.java:123)
+	at net.minecraft.server.integrated.IntegratedServer.init(IntegratedServer.java:160)
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:551)
+	at java.lang.Thread.run(Thread.java:750)
+Caused by: java.lang.ExceptionInInitializerError
+	at com.cosy.regenesisid.loot.LootEvents.onLootTableLoad(LootEvents.java:28)
+	at net.minecraftforge.fml.common.eventhandler.ASMEventHandler_13_LootEvents_onLootTableLoad_LootTableLoadEvent.invoke(.dynamic)
+	at net.minecraftforge.fml.common.eventhandler.ASMEventHandler.invoke(ASMEventHandler.java:90)
+	at net.minecraftforge.fml.common.eventhandler.EventBus.post(EventBus.java:182)
+	at net.minecraftforge.event.ForgeEventFactory.loadLootTable(ForgeEventFactory.java:775)
+	at net.minecraftforge.common.ForgeHooks.loadLootTable(ForgeHooks.java:1186)
+	at net.minecraft.world.storage.loot.LootTableManager$Loader.loadBuiltinLootTable(LootTableManager.java:156)
+	at net.minecraft.world.storage.loot.LootTableManager$Loader.load(LootTableManager.java:72)
+	at net.minecraft.world.storage.loot.LootTableManager$Loader.load(LootTableManager.java:53)
+	at com.google.common.cache.LocalCache$LoadingValueReference.loadFuture(LocalCache.java:3716)
+	at com.google.common.cache.LocalCache$Segment.loadSync(LocalCache.java:2424)
+	at com.google.common.cache.LocalCache$Segment.lockedGetOrLoad(LocalCache.java:2298)
+	at com.google.common.cache.LocalCache$Segment.get(LocalCache.java:2211)
+	... 12 more
+Caused by: java.lang.NullPointerException
+	at com.cosy.regenesisid.loot.LootConfig.table(LootConfig.java:137)
+	at com.cosy.regenesisid.loot.LootConfig.<clinit>(LootConfig.java:75)
+	... 25 more
+
+No Mixin Metadata is found in the Stacktrace.
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- System Details --
+Details:
+	Minecraft Version: 1.12.2
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 1.8.0_514, Azul Systems, Inc.
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Azul Systems, Inc.
+	Memory: 1802513896 bytes (1719 MB) / 2130182144 bytes (2031 MB) up to 5726797824 bytes (5461 MB)
+	JVM Flags: 2 total; -Xms1G -Xmx6G
+	IntCache: cache: 0, tcache: 0, allocated: 0, tallocated: 0
+	FML: MCP 9.42 Powered by Forge 14.23.5.2847 6 mods loaded, 6 mods active
+	States: 'U' = Unloaded 'L' = Loaded 'C' = Constructed 'H' = Pre-initialized 'I' = Initialized 'J' = Post-initialized 'A' = Available 'D' = Disabled 'E' = Errored
+
+	| State  | ID          | Version      | Source                          | Signature |
+	|:------ |:----------- |:------------ |:------------------------------- |:--------- |
+	| LCHIJA | minecraft   | 1.12.2       | minecraft.jar                   | None      |
+	| LCHIJA | mcp         | 9.42         | minecraft.jar                   | None      |
+	| LCHIJA | mixinbooter | 9.1          | minecraft.jar                   | None      |
+	| LCHIJA | FML         | 8.0.99.99    | recompiled_minecraft-1.12.2.jar | None      |
+	| LCHIJA | forge       | 14.23.5.2847 | recompiled_minecraft-1.12.2.jar | None      |
+	| LCHIJA | regenesis   | BETA 1.0     | regenesis-A1-dev.jar            | None      |
+
+	Loaded coremods (and transformers): 
+StripLatestForgeRequirements (strip-latest-forge-requirements-1.0-dev.jar)
+  
+OSXNarratorBlocker (osxnarratorblocker-1.0-dev.jar)
+  
+MixinBooter (mixinbooter-9.1.jar)
+  
+	GL info: ~~ERROR~~ RuntimeException: No OpenGL context found in the current thread.
+	Profiler Position: N/A (disabled)
+	Player Count: 0 / 8; []
+	Type: Integrated Server (map_client.txt)
+	Is Modded: Definitely; Client brand changed to 'fml,forge'

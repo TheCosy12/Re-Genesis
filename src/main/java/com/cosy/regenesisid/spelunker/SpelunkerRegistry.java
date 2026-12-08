@@ -22,8 +22,8 @@ import net.minecraftforge.fml.common.eventhandler.SubscribeEvent;
 @EventBusSubscriber(modid = Reference.MODID)
 public class SpelunkerRegistry {
 
-    public static final int DURATION_TICKS = 3600;       // 3 minuty (20 ticków = 1 sekunda)
-    public static final int LONG_DURATION_TICKS = 9600;  // 8 minut
+    public static final int DURATION_TICKS = 1800;       // 1.5 minuty (20 ticków = 1 sekunda)
+    public static final int LONG_DURATION_TICKS = 3600;  // 3 minut
 
     public static final Potion SPELUNKER_EFFECT = new PotionSpelunker();
     public static final PotionType SPELUNKER_TYPE =

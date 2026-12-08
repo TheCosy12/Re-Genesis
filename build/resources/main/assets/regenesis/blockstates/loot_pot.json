@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "normal": [
+      {
+        "model": "regenesis:loot_pot"
+      },
+      {
+        "model": "regenesis:loot_pot",
+        "y": 90
+      },
+      {
+        "model": "regenesis:loot_pot",
+        "y": 180
+      },
+      {
+        "model": "regenesis:loot_pot",
+        "y": 270
+      }
+    ]
+  }
+}

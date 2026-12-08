@@ -5,6 +5,7 @@ import com.cosy.regenesisid.util.Reference;
 import net.minecraft.block.Block;
 import net.minecraft.block.SoundType;
 import net.minecraft.block.material.Material;
+import net.minecraft.init.Items;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemBlock;
 import net.minecraft.item.ItemStack;
@@ -31,6 +32,9 @@ public class OreRegistry {
     public static final Item JADE;
     public static final Item COPPER_INGOT;
     public static final Item AMETHYST_SHARD;
+    public static final Item RAW_IRON;
+    public static final Item RAW_GOLD;
+    public static final Item RAW_COPPER;
 
     private static final Map<String, Block> ORE_BLOCKS = new LinkedHashMap<>();
     private static final List<Block> ALL_BLOCKS = new ArrayList<>();
@@ -54,6 +58,9 @@ public class OreRegistry {
         JADE = createItem("jade");
         COPPER_INGOT = createItem("copper_ingot");
         AMETHYST_SHARD = createItem("amethyst_shard");
+        RAW_IRON = createItem("raw_iron");
+        RAW_GOLD = createItem("raw_gold");
+        RAW_COPPER = createItem("raw_copper");
 
         for (OreType ore : OreType.ALL) {
             for (HostRock host : HostRock.values()) {
@@ -124,10 +131,24 @@ public class OreRegistry {
         for (Item item : ALL_ITEMS) {
             event.getRegistry().register(item);
         }
-        // Ruda miedzi -> sztabka miedzi (odmiany w innych skałach wypadają jako zwykła ruda miedzi)
-        Block copperOre = getOreBlock(OreType.COPPER, HostRock.STONE);
-        if (copperOre != null) {
-            GameRegistry.addSmelting(copperOre, new ItemStack(COPPER_INGOT), 0.7F);
+        // Surowe rudy -> sztabki (piec i blast furnace korzystają z tych samych receptur przetapiania)
+        GameRegistry.addSmelting(RAW_IRON, new ItemStack(Items.IRON_INGOT), 0.7F);
+        GameRegistry.addSmelting(RAW_GOLD, new ItemStack(Items.GOLD_INGOT), 1.0F);
+        GameRegistry.addSmelting(RAW_COPPER, new ItemStack(COPPER_INGOT), 0.7F);
+
+        // Bloki rud tych trzech metali (np. z Silk Touch) też da się przetopić na sztabki
+        smeltOreBlocks(OreType.IRON, new ItemStack(Items.IRON_INGOT), 0.7F);
+        smeltOreBlocks(OreType.GOLD, new ItemStack(Items.GOLD_INGOT), 1.0F);
+        smeltOreBlocks(OreType.COPPER, new ItemStack(COPPER_INGOT), 0.7F);
+    }
+
+    // Dodaje przetapianie wszystkich bloków danej rudy (we wszystkich skałach). Rudy z Minecrafta już to mają.
+    private static void smeltOreBlocks(OreType ore, ItemStack result, float xp) {
+        for (HostRock host : HostRock.values()) {
+            Block block = getOreBlock(ore, host);
+            if (block != null && block != ore.getVanillaBlock()) {
+                GameRegistry.addSmelting(block, result, xp);
+            }
         }
     }
 }
